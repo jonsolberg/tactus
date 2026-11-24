@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/icon.png" width="128" alt="Tactus icon"></p>
 
-# Tactus
+# Tactus (Garmin)
 
 **A metronome you feel instead of hear.** Tactus buzzes the beat on your wrist so you can keep time while you play: no click track in your ears, nothing for the audience to hear.
 
