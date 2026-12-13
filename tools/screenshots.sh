@@ -65,6 +65,11 @@ sleep 0.5
 snap f7-11-tap
 click $BACK 1
 snap f7-12-after-tap
+# the menu scrolled to its last item, "Follow the phone"
+hold $UP
+for i in 1 2 3 4 5 6 7; do click $DOWN 0.4; done
+snap f7-13-menu-follow
+click $BACK 1
 
 # Instinct 2
 run_app dist/instinct2.prg instinct2 monkeydo-instinct2

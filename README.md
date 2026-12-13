@@ -43,7 +43,7 @@ Made for the Garmin fenix 7, and it also runs on most Connect IQ watches from th
 | **Hold UP** (Menu) | Menu gesture / hold button | Settings |
 | **BACK** | Back button / swipe right | Stop. When stopped, exit. |
 
-**Settings menu:** Tempo · Tap tempo · Time signature · Accent · Pulse (vibrate / beep / both) · Vibration strength · Display (auto / colour / black and white)
+**Settings menu:** Tempo · Tap tempo · Time signature · Accent · Pulse (vibrate / beep / both) · Vibration strength · Display (auto / colour / black and white) · Follow the phone
 
 <p align="center">
   <img src="docs/screenshots/fenix7-menu.png" width="240" alt="Settings menu">
