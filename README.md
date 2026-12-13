@@ -48,6 +48,7 @@ Made for the Garmin fenix 7, and it also runs on most Connect IQ watches from th
 <p align="center">
   <img src="docs/screenshots/fenix7-menu.png" width="240" alt="Settings menu">
   <img src="docs/screenshots/fenix7-tap-tempo.png" width="240" alt="Tap tempo">
+  <img src="docs/screenshots/fenix7-follow.png" width="240" alt="Follow the phone in the menu">
 </p>
 
 <p align="center">
