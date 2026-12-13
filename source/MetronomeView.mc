@@ -90,6 +90,11 @@ class MetronomeView extends WatchUi.View {
         if (_engine.playing) {
             info = _barLabel + " " + _engine.bar.toString() + "  " + Prefs.tempoName();
         }
+        // following an app on the phone: say which one instead of the tempo name
+        var src = Remote.source();
+        if (src != null) {
+            info = (_engine.playing ? _barLabel + " " + _engine.bar.toString() : _bpmLabel) + "  · " + src;
+        }
         dc.setColor(Theme.mono ? Theme.fg : Graphics.COLOR_LT_GRAY, Graphics.COLOR_TRANSPARENT);
         dc.drawText(cx, (h * yInfo).toNumber(), Graphics.FONT_XTINY, info,
             Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);

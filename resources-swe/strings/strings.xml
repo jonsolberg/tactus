@@ -27,4 +27,6 @@
     <string id="TapHint">Tryck START</string>
     <string id="TapHint2">i takt</string>
     <string id="TapSave">BACK sparar</string>
+    <string id="Follow">Följ telefonen</string>
+    <string id="FollowSub">Tempo från Side B, Stämma, Plektrum</string>
 </strings>

@@ -15,6 +15,7 @@
 // along with this program. If not, see <https://www.gnu.org/licenses/>.
 
 import Toybox.Application;
+import Toybox.Communications;
 import Toybox.Lang;
 import Toybox.WatchUi;
 
@@ -30,6 +31,16 @@ class TactusApp extends Application.AppBase {
         Prefs.load();
         Theme.apply();
         _engine = new MetronomeEngine();
+        if (Communications has :registerForPhoneAppMessages) {
+            Communications.registerForPhoneAppMessages(method(:onPhone));
+        }
+    }
+
+    // Tempo (and start/stop) from Side B, Stämma or Plektrum on the phone.
+    function onPhone(msg as Communications.PhoneAppMessage) as Void {
+        if (msg != null) {
+            Remote.receive(msg.data, _engine);
+        }
     }
 
     function onStop(state) {

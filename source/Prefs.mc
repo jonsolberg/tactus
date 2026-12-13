@@ -33,6 +33,7 @@ module Prefs {
     var pulse = PULSE_VIBRATE;
     var strength = 1;    // 0 light, 1 medium, 2 strong
     var display = DISPLAY_AUTO;
+    var follow = true;   // take tempo and start/stop from Side B, Stämma or Plektrum on the phone
 
     function load() {
         bpm = clamp(readNumber("bpm", 100), MIN_BPM, MAX_BPM);
@@ -41,6 +42,7 @@ module Prefs {
         pulse = clamp(readNumber("pulse", PULSE_VIBRATE), 0, 2);
         strength = clamp(readNumber("strength", 1), 0, 2);
         display = clamp(readNumber("display", DISPLAY_AUTO), 0, 2);
+        follow = readNumber("follow", 1) != 0;
     }
 
     function save() {
@@ -50,6 +52,7 @@ module Prefs {
         Application.Storage.setValue("pulse", pulse);
         Application.Storage.setValue("strength", strength);
         Application.Storage.setValue("display", display);
+        Application.Storage.setValue("follow", follow ? 1 : 0);
     }
 
     function setBpm(value) {

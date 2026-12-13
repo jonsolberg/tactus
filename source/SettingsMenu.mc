@@ -17,6 +17,7 @@ module SettingsMenu {
         menu.addItem(new WatchUi.MenuItem(str(Rez.Strings.Pulse), pulseLabels()[Prefs.pulse], :pulse, null));
         menu.addItem(new WatchUi.MenuItem(str(Rez.Strings.Strength), strengthLabels()[Prefs.strength], :strength, null));
         menu.addItem(new WatchUi.MenuItem(str(Rez.Strings.Display), displayLabels()[Prefs.display], :display, null));
+        menu.addItem(new WatchUi.ToggleMenuItem(str(Rez.Strings.Follow), str(Rez.Strings.FollowSub), :follow, Prefs.follow, null));
         WatchUi.pushView(menu, new SettingsMenuDelegate(engine), WatchUi.SLIDE_UP);
     }
 
@@ -65,6 +66,9 @@ class SettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
             ChoiceMenu.open(str(Rez.Strings.Pulse), SettingsMenu.pulseLabels(), Prefs.pulse, item, :pulse);
         } else if (id == :strength) {
             ChoiceMenu.open(str(Rez.Strings.Strength), SettingsMenu.strengthLabels(), Prefs.strength, item, :strength);
+        } else if (id == :follow) {
+            Prefs.follow = (item as WatchUi.ToggleMenuItem).isEnabled();
+            Prefs.save();
         } else if (id == :display) {
             ChoiceMenu.open(str(Rez.Strings.Display), SettingsMenu.displayLabels(), Prefs.display, item, :display);
         }

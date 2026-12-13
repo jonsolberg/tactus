@@ -77,7 +77,9 @@
             <iq:product id="instinct2x"/>
             <iq:product id="instinctcrossover"/>
         </iq:products>
-        <iq:permissions/>
+        <iq:permissions>
+            <iq:uses-permission id="Communications"/>
+        </iq:permissions>
         <iq:languages>
             <iq:language>eng</iq:language>
             <iq:language>swe</iq:language>

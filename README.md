@@ -23,6 +23,7 @@ Made for the Garmin fenix 7, and it also runs on most Connect IQ watches from th
 - **Time signatures:** 1/4, 2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8, 12/8
 - **Tempo 30–250 BPM**, with the Italian tempo marking shown (Largo, Andante, Allegro…)
 - **Tap tempo:** tap START in time with the music and Tactus picks up the tempo
+- **Follows the phone:** [Side B](https://github.com/jonsolberg/Side-B), [Stämma Player](https://github.com/jonsolberg/stamma) and [Plektrum](https://github.com/jonsolberg/plektrum) send their tempo and play/stop to Tactus through Garmin Connect (*Follow the phone* in the menu). Start/stop arrives with a small Bluetooth delay.
 - **Vibrate, beep, or both.** Beeps need a watch with a speaker or beeper, such as the fenix.
 - **Three vibration strengths** (light, medium, strong)
 - **Colour or black-and-white display.** *Auto* picks the right one for your watch, and you can also choose it yourself.
